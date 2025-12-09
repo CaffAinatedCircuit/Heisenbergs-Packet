@@ -1,0 +1,20 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+
+============== tb_heisenberg START ==============
+
+Running dx/obs/payload sweep...
+
+CASE ID=1 | IN=0x000 | dx_req=1 | OBS=0x000 | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=2 | IN=0xfff | dx_req=1 | OBS=0x000 | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=3 | IN=0xa5a | dx_req=1 | OBS=0x000 | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=4 | IN=0x369 | dx_req=1 | OBS=0x000 | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=5 | IN=0x000 | dx_req=1 | OBS=0x001 | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=6 | IN=0xfff | dx_req=1 | OBS=0x001 | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=7 | IN=0xa5a | dx_req=1 | OBS=0x001 | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=8 | IN=0x369 | dx_req=1 | OBS=0x001 | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=9 | IN=0x000 | dx_req=1 | OBS=0x00f | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=10 | IN=0xfff | dx_req=1 | OBS=0x00f | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=11 | IN=0xa5a | dx_req=1 | OBS=0x00f | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=12 | IN=0x369 | dx_req=1 | OBS=0x00f | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS
+CASE ID=13 | IN=0x000 | dx_req=1 | OBS=0x0ff | dx_act=1 | dp_act=12 | OUT=0x000 | OUT_V=0 | MODE=1 | PASS

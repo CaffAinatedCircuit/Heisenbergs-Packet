@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_heisenberg_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_heisenberg" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="1000000001fs"></ZoomEndTime>
+      <Cursor1Time time="1000000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="71"></NameColumnWidth>
+      <ValueColumnWidth column_width="58"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="33" />
+   <wvobject fp_name="/tb_heisenberg/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/rst_n" type="logic">
+      <obj_property name="ElementShortName">rst_n</obj_property>
+      <obj_property name="ObjectShortName">rst_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/payload_in" type="array">
+      <obj_property name="ElementShortName">payload_in[11:0]</obj_property>
+      <obj_property name="ObjectShortName">payload_in[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/valid_in" type="logic">
+      <obj_property name="ElementShortName">valid_in</obj_property>
+      <obj_property name="ObjectShortName">valid_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/ready_out" type="logic">
+      <obj_property name="ElementShortName">ready_out</obj_property>
+      <obj_property name="ObjectShortName">ready_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/requested_delta_x" type="array">
+      <obj_property name="ElementShortName">requested_delta_x[3:0]</obj_property>
+      <obj_property name="ObjectShortName">requested_delta_x[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/observer_probe_mask" type="array">
+      <obj_property name="ElementShortName">observer_probe_mask[11:0]</obj_property>
+      <obj_property name="ObjectShortName">observer_probe_mask[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/lanes_out" type="array">
+      <obj_property name="ElementShortName">lanes_out[11:0]</obj_property>
+      <obj_property name="ObjectShortName">lanes_out[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/lane_valid" type="array">
+      <obj_property name="ElementShortName">lane_valid[11:0]</obj_property>
+      <obj_property name="ObjectShortName">lane_valid[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/actual_delta_x_out" type="array">
+      <obj_property name="ElementShortName">actual_delta_x_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">actual_delta_x_out[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/actual_delta_p_out" type="array">
+      <obj_property name="ElementShortName">actual_delta_p_out[3:0]</obj_property>
+      <obj_property name="ObjectShortName">actual_delta_p_out[3:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/quantum_state_out" type="array">
+      <obj_property name="ElementShortName">quantum_state_out[11:0]</obj_property>
+      <obj_property name="ObjectShortName">quantum_state_out[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/payload_out" type="array">
+      <obj_property name="ElementShortName">payload_out[11:0]</obj_property>
+      <obj_property name="ObjectShortName">payload_out[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/payload_valid_out" type="logic">
+      <obj_property name="ElementShortName">payload_valid_out</obj_property>
+      <obj_property name="ObjectShortName">payload_valid_out</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/dx_values" type="array">
+      <obj_property name="ElementShortName">dx_values[0:5][31:0]</obj_property>
+      <obj_property name="ObjectShortName">dx_values[0:5][31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/obs_patterns" type="array">
+      <obj_property name="ElementShortName">obs_patterns[0:4][11:0]</obj_property>
+      <obj_property name="ObjectShortName">obs_patterns[0:4][11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/total_packets" type="array">
+      <obj_property name="ElementShortName">total_packets[31:0]</obj_property>
+      <obj_property name="ObjectShortName">total_packets[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/invariant_errors" type="array">
+      <obj_property name="ElementShortName">invariant_errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">invariant_errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/decode_mismatches" type="array">
+      <obj_property name="ElementShortName">decode_mismatches[31:0]</obj_property>
+      <obj_property name="ObjectShortName">decode_mismatches[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/test_id_counter" type="array">
+      <obj_property name="ElementShortName">test_id_counter[31:0]</obj_property>
+      <obj_property name="ObjectShortName">test_id_counter[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_dx_1" type="array">
+      <obj_property name="ElementShortName">cov_dx_1[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_dx_1[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_dx_2" type="array">
+      <obj_property name="ElementShortName">cov_dx_2[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_dx_2[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_dx_3" type="array">
+      <obj_property name="ElementShortName">cov_dx_3[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_dx_3[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_dx_4" type="array">
+      <obj_property name="ElementShortName">cov_dx_4[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_dx_4[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_dx_6" type="array">
+      <obj_property name="ElementShortName">cov_dx_6[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_dx_6[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_dx_12" type="array">
+      <obj_property name="ElementShortName">cov_dx_12[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_dx_12[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_obs_none" type="array">
+      <obj_property name="ElementShortName">cov_obs_none[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_obs_none[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_obs_1lane" type="array">
+      <obj_property name="ElementShortName">cov_obs_1lane[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_obs_1lane[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_obs_4lane" type="array">
+      <obj_property name="ElementShortName">cov_obs_4lane[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_obs_4lane[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_obs_8lane" type="array">
+      <obj_property name="ElementShortName">cov_obs_8lane[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_obs_8lane[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/cov_obs_all" type="array">
+      <obj_property name="ElementShortName">cov_obs_all[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cov_obs_all[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/NUM_DX" type="array">
+      <obj_property name="ElementShortName">NUM_DX[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NUM_DX[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_heisenberg/NUM_OBS" type="array">
+      <obj_property name="ElementShortName">NUM_OBS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">NUM_OBS[31:0]</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,9 @@
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 7d72ea64a2604114b8805ed434d2d498 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_heisenberg_behav xil_defaultlib.tb_heisenberg xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+WARNING: [XSIM 43-4127] File "F:/Rishik/Github/Heisenbergs_Packet/Heisenbergs_Packet.srcs/sim_1/new/tb_heisenberg.sv" Line 283 : The "System Verilog Property Declaration" is not supported yet for simulation. The statement will be ignored.
+WARNING: [XSIM 43-4127] File "F:/Rishik/Github/Heisenbergs_Packet/Heisenbergs_Packet.srcs/sim_1/new/tb_heisenberg.sv" Line 289 : The "System Verilog Assertion" is not supported yet for simulation. The statement will be ignored.
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel

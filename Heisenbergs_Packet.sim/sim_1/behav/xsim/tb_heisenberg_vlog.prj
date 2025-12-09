@@ -1,0 +1,16 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../Heisenbergs_Packet.srcs/sources_1/new/heisenberg_compensator.v" \
+"../../../../Heisenbergs_Packet.srcs/sources_1/new/heisenberg_gearbox.v" \
+"../../../../Heisenbergs_Packet.srcs/sources_1/new/heisenberg_packet_deserializer.v" \
+"../../../../Heisenbergs_Packet.srcs/sources_1/new/heisenberg_packet_engine.v" \
+"../../../../Heisenbergs_Packet.srcs/sources_1/new/heisenberg_scrambler.v" \
+
+sv xil_defaultlib  \
+"../../../../Heisenbergs_Packet.srcs/sim_1/new/tb_heisenberg.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

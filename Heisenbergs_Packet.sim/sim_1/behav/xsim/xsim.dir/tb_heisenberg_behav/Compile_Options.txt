@@ -1,0 +1,1 @@
+-wto "7d72ea64a2604114b8805ed434d2d498" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "tb_heisenberg_behav" "xil_defaultlib.tb_heisenberg" "xil_defaultlib.glbl" -log "elaborate.log" 
